@@ -7,10 +7,8 @@ final class PlayerEngine {
     let player = AVPlayer()
     private init() {}
 }
-
 @MainActor
 final class PlayerViewModel: ObservableObject {
-
     @Published private(set) var isPlaying: Bool = false
     @Published private(set) var isBuffering: Bool = false
     @Published private(set) var duration: Double = 0
@@ -55,7 +53,7 @@ final class PlayerViewModel: ObservableObject {
         if isConnected {
             if errorMessage == "No Internet Connection" { clearError() }
         } else {
-            setError("No Internet Connection")
+            setError("No Internet Connection ")
         }
     }
 
